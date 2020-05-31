@@ -1,1 +1,1 @@
-Welcome to the ssh-audit wiki!
+[SSH Hardening Guides](https://github.com/jtesta/ssh-audit/wiki/SSH-Hardening-Guides)

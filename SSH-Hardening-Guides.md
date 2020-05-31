@@ -5,4 +5,5 @@ Official hardening guides are available here: https://www.sshaudit.com/hardening
 Unofficial, community-provided guides are below:
 
 * [OPNsense](https://github.com/jtesta/ssh-audit/wiki/OPNsense-SSH-hardening-guide)
-* TODO (create a new page for each system, and link to it in this list)
+
+When a new system is added to the list above, please [create a new Issue](https://github.com/jtesta/ssh-audit/issues/) to notify us so that [links on the website](https://www.sshaudit.com/hardening_guides.html) can be updated.

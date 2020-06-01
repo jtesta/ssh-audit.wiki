@@ -12,8 +12,8 @@ As of 2020-06-01, you can tune the following SSH settings:
 - Enable/Disable the SSH server
 - Limit the user group who can login over SSH
 - Allow/Disallow root user login
-- Allow/Disallow password login (set up user keys in `System -> Access -> Users -> Add/Edit user -> Authorized keys`
-- Configure an alternative SSH port)
+- Allow/Disallow password login (set up user keys in `System -> Access -> Users -> Add/Edit user -> Authorized keys`)
+- Configure an alternative SSH port
 - Limit the interfaces the SSH server listens on
 - Select the allowed key exchange algorithms _(see how to enable the feature below)_
 - Select the allowed ciphers _(see how to enable the feature below)_

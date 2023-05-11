@@ -6,6 +6,7 @@ Unofficial, community-provided guides are below:
 
 * [ArubaOS Switch (AOS S) 16.11](https://github.com/jtesta/ssh-audit/wiki/ArubaOS-Switch-(AOS-S)-16.11)
 * [Dropbear 2022.83](https://github.com/jtesta/ssh-audit/wiki/Dropbear-2022.83)
+* [FreeBSD](https://github.com/jtesta/ssh-audit/wiki/FreeBSD-OpenSSH-Hardening-Guides)
 * [macOS](https://github.com/jtesta/ssh-audit/wiki/macOS)
 * [OPNsense 20.1.2 and newer](https://github.com/jtesta/ssh-audit/wiki/OPNsense-20.1.2-and-newer)
 * [Proxmox-VE-7.3-6](https://github.com/jtesta/ssh-audit/wiki/Proxmox-VE-7.3-6)

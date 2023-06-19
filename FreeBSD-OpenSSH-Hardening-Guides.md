@@ -2,6 +2,13 @@
 >
 > Taken from: https://github.com/bsdlabs/ssh-hardening
 
+These instructions have been tested against the following versions:
+* 12.4-RELEASE
+* 12.4-STABLE
+* 13.2-RELEASE
+* 13.2-STABLE
+* 14.0-CURRENT
+
 # Server
 
 1. Remove existing key-pairs, disable DSA & ECDSA

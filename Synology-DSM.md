@@ -10,6 +10,8 @@ Connect to a Synology device via its web interface in order to apply these optio
 
 This opens a window **Customize encryption mode**, which contains 3 rows: ``Cipher``, ``KEX`` and ``MAC``, configure them as follows:
 
+## Customize encryption mode
+
 ### Cipher
 
 Only leave the following ciphers enabled:

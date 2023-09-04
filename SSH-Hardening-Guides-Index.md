@@ -8,7 +8,7 @@ Unofficial, community-provided guides are below:
 * [Dropbear 2022.83](https://github.com/jtesta/ssh-audit/wiki/Dropbear-2022.83)
 * [FreeBSD](https://github.com/jtesta/ssh-audit/wiki/FreeBSD-OpenSSH-Hardening-Guides)
 * [macOS](https://github.com/jtesta/ssh-audit/wiki/macOS)
-* [OPNsense 20.1.2 and newer](https://github.com/jtesta/ssh-audit/wiki/OPNsense-20.1.2-and-newer)
+* [[OPNsense|OPNsense-20.7-and-newer]]
 * [Proxmox-VE-7.3-6](https://github.com/jtesta/ssh-audit/wiki/Proxmox-VE-7.3-6)
 * [[Synology Disk Station Manager (DSM)|Synology-DSM]]
 

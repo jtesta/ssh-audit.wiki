@@ -14,7 +14,7 @@ This opens a window **Customize encryption mode**, which contains 3 rows: ``Ciph
 
 ### Cipher
 
-Only leave the following ciphers enabled:
+Leave the following ciphers enabled and disable the remaining ones:
 
 ```
 aes128-ctr

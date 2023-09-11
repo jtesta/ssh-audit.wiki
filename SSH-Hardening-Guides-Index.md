@@ -6,6 +6,7 @@ Unofficial, community-provided guides are below:
 
 * [ArubaOS Switch (AOS S) 16.11](https://github.com/jtesta/ssh-audit/wiki/ArubaOS-Switch-(AOS-S)-16.11)
 * [Dropbear 2022.83](https://github.com/jtesta/ssh-audit/wiki/Dropbear-2022.83)
+* [[Fortinet FortiOS|Fortinet-FortiOS]]
 * [FreeBSD](https://github.com/jtesta/ssh-audit/wiki/FreeBSD-OpenSSH-Hardening-Guides)
 * [macOS](https://github.com/jtesta/ssh-audit/wiki/macOS)
 * [[OPNsense|OPNsense-20.7-and-newer]]

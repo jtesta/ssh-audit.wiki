@@ -1,4 +1,4 @@
-Synology Disk Station Manager or short **DSM** is an Linux-based operating system shipped with various devices made by Synology.
+Synology Disk Station Manager or short **DSM** is an Linux-based operating system shipped with various devices made by Synology. This guide currently covers the main 7.2.
 
 # DSM 7.2
 

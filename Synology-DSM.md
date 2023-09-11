@@ -2,7 +2,7 @@ Synology Disk Station Manager or short **DSM** is an Linux-based operating syste
 
 # DSM 7.2
 
-Connect to a Synology device via its web interface in order to apply these options:
+Connect to a Synology device with DSM 7.2 via its web interface in order to apply these options:
 
 * Open the **Control Panel**
 * On the bar, scroll down to **Connectivity** and click on **Terminal & SNMP**

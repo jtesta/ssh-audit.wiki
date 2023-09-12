@@ -77,7 +77,7 @@ end
 
 * [Fortinet document library: FortiGate / FortiOS 5.6.0 > CLI Reference](https://docs.fortinet.com/document/fortigate/5.6.0/cli-reference/307604): Page 569, ``strong-crypto`` defaults to **enable**
 * [Fortinet document library: FortiGate / FortiOS 5.4.0 > CLI Reference](https://docs.fortinet.com/document/fortigate/5.4.0/cli-reference/1620): Page 163-164, ``strong-crypto`` defaults to **disable**
-* [Fortinet document library: FortiGate / FortiOS 5.0.0 > CLI Reference](https://docs.fortinet.com/document/fortigate/5.0.0/cli-reference/307604): Page 527, SSHv1 defaults to **disable**, this is the earliest reference, newer versions stick to the same default.
+* [Fortinet document library: FortiGate / FortiOS 5.0.0 > CLI Reference](https://docs.fortinet.com/document/fortigate/5.0.0/cli-reference/307604): Page 527, ``admin-ssh-v1`` defaults to **disable**. This is the earliest reference found, newer versions stick to the same default.
 
 ## Limitations
 

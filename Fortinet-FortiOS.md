@@ -55,7 +55,7 @@ end
 
 ## FortiOS >= 5.6.0 <= 7.0.1
 
-Starting with FortiOS 5.6 ``strong-crypto`` defaults to **enable** while SSHv1 defaults to **disable** since __at least__ FortiOS 5.0.
+Starting with FortiOS 5.6 ``strong-crypto`` defaults to **enable** while SSHv1 defaults to **disable** since _at least_ FortiOS 5.0.
 
 ```
 config system global

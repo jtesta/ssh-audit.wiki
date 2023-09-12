@@ -68,7 +68,7 @@ strong-crypto       : enable
 After FortiOS 6.4.5 ``strong-crypto`` defaults to **enable**.
 
 ```
-# config system global
+config system global
 set ssh-cbc-cipher disable
 set ssh-hmac-md5 disable
 set ssh-kex-sha1 disable

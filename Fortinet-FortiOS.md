@@ -31,7 +31,7 @@ end
 * [Fortinet document library: FortiGate / FortiOS 7.4.1 CLI Reference > CLI reference > config system global](https://docs.fortinet.com/document/fortigate/7.4.1/cli-reference/1620): 
   * ``ssh-kex-algo`` allows enabling or disabling **11** KEX algorithms.
 * [Fortinet document library: FortiGate / FortiOS 7.4.0 CLI Reference > CLI reference > config system global](https://docs.fortinet.com/document/fortigate/7.4.0/cli-reference/1620):
-  * ``ssh-hostkey-algo`` is becomes available
+  * ``ssh-hostkey-algo`` becomes available
   * ``ssh-kex-algo`` allows enabling or disabling **8** KEX algorithms. 
 * [Fortinet document library: FortiGate / FortiOS 7.2.5 CLI Reference > CLI reference > config system global](https://docs.fortinet.com/document/fortigate/7.2.5/cli-reference/1620):
   *  ``ssh-hostkey-algo`` is **not** available.

@@ -28,3 +28,8 @@ In most versions of RouterOS the options available don't permit reaching a perfe
 * Host-key algorithms: Not (yet) adjustable.
 * Key exchange algorithms: Offers only limited adjustability (``strong-crypto=yes``)
 * Message authentication codes: Not (yet) adjustable.
+
+## Validated versions
+
+* RouterOS 7.11.2
+* RouterOS 6.49.10

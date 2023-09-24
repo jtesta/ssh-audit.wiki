@@ -55,6 +55,6 @@ Click on **Save** to close the window **Customize encryption mode**, returning b
 
 At least DSM version 7.2 doesn't allow you reaching a perfect score, since neither host keys, nor host-key algorithms can be updated or modified in a supported way other than by manually modifying ``/etc/ssh/sshd_config``. Also those manual changes are likely overwritten by i.e. system updates or other configuration changes via the DSM web interface.
 
-## Last validated major version
+## Validated major version
 
 * DSM 7.2-64570 Update 3 

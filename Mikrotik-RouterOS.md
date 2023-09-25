@@ -12,7 +12,14 @@ RouterOS 7.7 was the first release supporting ``ed25519`` host keys.
 ```
 
 **References**
-* [mikrotik.com: All current and historical changelogs](https://mikrotik.com/download/changelogs)
+* [mikrotik.com: All current and historical changelogs](https://mikrotik.com/download/changelogs): 
+```
+What's new in 7.7 (2023-Jan-12 09:35): 
+
+[...]
+
+*) ssh - added support for Ed25519 key exchange;``
+```
 
 ## RouterOS <= 7.6
 

@@ -52,3 +52,11 @@ AOS-S 16.11 doesn't allow you reaching a perfect score, here are some reasons:
   * AOS-S supports either RSA (up to 3072 Bit) or DSA (up to 1024 Bit) host keys, that's it so far.
 * MACs: ```hmac-sha2-256``` cannot be disabled, as it is the only remaining after disabling all other 
 insecure MACs.
+
+## Validated versions
+
+| 16.11.x       |
+| ------------- |
+| YA.16.11.0013 |
+| YA.16.11.0008 |
+| YA.16.11.0005 |

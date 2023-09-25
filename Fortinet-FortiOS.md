@@ -59,8 +59,11 @@ end
 **References**
 
 * [Fortinet document library: FortiGate / FortiOS 7.0.0 > New Features > Enabling individual ciphers in the SSH administrative access protocol](https://docs.fortinet.com/document/fortigate/7.0.0/new-features/765236/enabling-individual-ciphers-in-the-ssh-administrative-access-protocol-7-0-2)
-* [Fortinet document library: FortiGate / FortiOS 7.0.2 > CLI reference > config system global](https://docs.fortinet.com/document/fortigate/7.0.2/cli-reference/1620): Previous commands like ``set ssh-kex-sha1`` are not available anymore, new commands like ``set ssh-kex-algo`` is available.
-* [Fortinet document library: FortiGate / FortiOS 7.0.1 > CLI reference > config system global](https://docs.fortinet.com/document/fortigate/7.0.1/cli-reference/1620): Commands like ``set ssh-key-sha1`` are still available.
+* [Fortinet document library: FortiGate / FortiOS 7.0.2 > CLI reference > config system global](https://docs.fortinet.com/document/fortigate/7.0.2/cli-reference/1620):
+  * Previous commands like ``set ssh-kex-sha1`` are not available anymore.
+  * New commands like ``set ssh-kex-algo`` have been introduced.
+* [Fortinet document library: FortiGate / FortiOS 7.0.1 > CLI reference > config system global](https://docs.fortinet.com/document/fortigate/7.0.1/cli-reference/1620):
+  * Commands like ``set ssh-key-sha1`` are still available.
 
 ## FortiOS >= 5.6.0 <= 7.0.1
 

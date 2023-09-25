@@ -31,5 +31,7 @@ In most versions of RouterOS the options available don't permit reaching a perfe
 
 ## Validated versions
 
-* RouterOS 7.11.2
-* RouterOS 6.49.10
+| 7.x    | 6.x     |
+| ------ | ------- |
+| 7.11.2 | 6.49.10 |
+| 7.3.1  |         |

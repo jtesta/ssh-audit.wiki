@@ -7,7 +7,7 @@ SSH into an appliance running FortiOS, or use a local serial connection in order
 FortiOS 7.4 releases have introduced changes with individual releases, they are summarized into a single section:
 
 * 7.4.0: ``set ssh-hostkey-algo`` added, it allows configuring one or more SSH host key algorithms
-* 7.4.1: ``set ssh-kex-algo`` allows configuring more KEX algorithms than previous releases
+* 7.4.1: ``set ssh-kex-algo`` modified, it allows configuring more KEX algorithms than in previous releases
 
 ```
 config system global

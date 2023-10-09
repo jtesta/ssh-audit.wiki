@@ -57,5 +57,7 @@ At least DSM version 7.2 doesn't allow you reaching a perfect score, since neith
 
 ## Validated versions
 
-* DSM 7.2.1-69057
-* DSM 7.2-64570 Update 3 
+| DSM                    | ssh-audit  |
+| ---------------------- | ------------- |
+| DSM 7.2.1-69057        | [master @ 02ab487232de438c0811116f2676cb1c9b5f3d62 ](https://github.com/jtesta/ssh-audit/commit/02ab487232de438c0811116f2676cb1c9b5f3d62) |
+| DSM 7.2-64570 Update 3 | |

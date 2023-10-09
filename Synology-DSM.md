@@ -57,4 +57,5 @@ At least DSM version 7.2 doesn't allow you reaching a perfect score, since neith
 
 ## Validated versions
 
+* DSM 7.2.1-69057
 * DSM 7.2-64570 Update 3 

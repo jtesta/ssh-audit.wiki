@@ -101,7 +101,9 @@ In most versions of FortiOS the configuration options available don't permit rea
 
 ## Validated versions
 
-| 7.4.x  | 7.2.x | 7.0.x  |
-| ------ | ----- | ------ |
-| 7.4.1  | 7.2.5 | 7.0.12 |
-|        |       | 7.0.11 |
+| FortiOS | ssh-audit |
+| ------- | --------- |
+| 7.4.1   | [master @ 02ab487232de438c0811116f2676cb1c9b5f3d62 ](https://github.com/jtesta/ssh-audit/commit/02ab487232de438c0811116f2676cb1c9b5f3d62) |
+| 7.2.5   | [master @ 02ab487232de438c0811116f2676cb1c9b5f3d62 ](https://github.com/jtesta/ssh-audit/commit/02ab487232de438c0811116f2676cb1c9b5f3d62) |
+| 7.0.12  | [master @ 02ab487232de438c0811116f2676cb1c9b5f3d62 ](https://github.com/jtesta/ssh-audit/commit/02ab487232de438c0811116f2676cb1c9b5f3d62) |
+| 7.0.11  | [master @ 02ab487232de438c0811116f2676cb1c9b5f3d62 ](https://github.com/jtesta/ssh-audit/commit/02ab487232de438c0811116f2676cb1c9b5f3d62) |

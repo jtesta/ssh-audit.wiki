@@ -36,6 +36,6 @@ sudo launchctl stop com.openssh.sshd
 
 ## Validated versions
 
-| macOS       | ssh ssh-audit |
-| ----------- | ------------- |
+| macOS       | ssh-audit |
+| ----------- | --------- |
 | Sonoma 14.0 | [master @ 02ab487232de438c0811116f2676cb1c9b5f3d62 ](https://github.com/jtesta/ssh-audit/commit/02ab487232de438c0811116f2676cb1c9b5f3d62) |

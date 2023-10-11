@@ -38,7 +38,8 @@ In most versions of RouterOS the options available don't permit reaching a perfe
 
 ## Validated versions
 
-| 7.x    | 6.x     |
-| ------ | ------- |
-| 7.11.2 | 6.49.10 |
-| 7.3.1  |         |
+| RouterOS | ssh-audit |
+| -------- | --------- |
+| 7.11.2   | [master @ 02ab487232de438c0811116f2676cb1c9b5f3d62 ](https://github.com/jtesta/ssh-audit/commit/02ab487232de438c0811116f2676cb1c9b5f3d62) |
+| 7.3.1    | [master @ 02ab487232de438c0811116f2676cb1c9b5f3d62 ](https://github.com/jtesta/ssh-audit/commit/02ab487232de438c0811116f2676cb1c9b5f3d62) |
+| 6.49.10  | [master @ 02ab487232de438c0811116f2676cb1c9b5f3d62 ](https://github.com/jtesta/ssh-audit/commit/02ab487232de438c0811116f2676cb1c9b5f3d62) |

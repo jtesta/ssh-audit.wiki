@@ -1,4 +1,4 @@
-**NOTE: It is unknown what version of MacOS this guide is written for.  Please [open an issue](https://github.com/jtesta/ssh-audit/issues/new/choose) and notify us of your MacOS version if you successfully use this guide.**
+The community has indicated that the following instructions work for macOS 13 (Ventura) and 14 (Sonoma).
 
 Note: all commands below are to be executed as the root user.
 

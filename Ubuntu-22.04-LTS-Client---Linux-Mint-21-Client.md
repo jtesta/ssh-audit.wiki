@@ -3,7 +3,7 @@ Can't connect to github from ssh Linux Mint 21
 
 I have executed the following actions to connect to github
 
-`# create ssh key`
+`# create ssh key`\
 `usu@serv:~$ ssh-keygen -t rsa -b 4096 -C usu@serv.xxx`
 
 `Your public key has been saved in /home/usu/.ssh/id_rsa.pub`

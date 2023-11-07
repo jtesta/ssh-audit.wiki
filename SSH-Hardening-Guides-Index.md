@@ -7,7 +7,7 @@ Unofficial, community-provided guides are below:
 * [ArubaOS Switch (AOS S) 16.11](https://github.com/jtesta/ssh-audit/wiki/ArubaOS-Switch-(AOS-S)-16.11)
 * [Dropbear 2022.83](https://github.com/jtesta/ssh-audit/wiki/Dropbear-2022.83)
 * [[Fortinet FortiOS|Fortinet-FortiOS]]
-* [FreeBSD](https://github.com/jtesta/ssh-audit/wiki/FreeBSD-OpenSSH-Hardening-Guides)
+* [[FreeBSD|FreeBSD]]
 * [[macOS 13 (Ventura) & 14 (Sonoma)|macOS-13-(Ventura)-&-14-(Sonoma)]]
 * [[OPNsense|OPNsense-20.7-and-newer]]
 * [Proxmox-VE-7.3-6](https://github.com/jtesta/ssh-audit/wiki/Proxmox-VE-7.3-6)

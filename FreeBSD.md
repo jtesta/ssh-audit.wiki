@@ -7,7 +7,9 @@ These instructions have been tested against the following versions:
 * 12.4-STABLE
 * 13.2-RELEASE
 * 13.2-STABLE
-* 14.0-CURRENT
+* 14.0-RELEASE
+* 14.0-STABLE
+* 15.0-CURRENT
 
 # Server
 

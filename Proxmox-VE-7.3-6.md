@@ -40,7 +40,7 @@ EOF
 ```
 service ssh restart
 ```
-### 6. Restart OpenSSH server
+### 6. Redistribute new hosts key fingerprints on cluster nodes
 ```
 pvecm updatecerts
 ```

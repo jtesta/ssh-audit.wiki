@@ -40,3 +40,7 @@ EOF
 ```
 service ssh restart
 ```
+### 6. Restart OpenSSH server
+```
+pvecm updatecerts
+```

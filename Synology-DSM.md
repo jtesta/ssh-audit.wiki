@@ -26,7 +26,7 @@ aes256-ctr
 aes256-gcm@openssh.com
 ```
 
-In order to work around [CVE-2023-48795](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-48795) `chacha20-poly1305@openssh.com` is disabled until Synology eventually provides a patched of OpenSSH with DSM. Last checked against: DSM 7.2.1-69057 Update 4.
+In order to work around [CVE-2023-48795](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-48795) `chacha20-poly1305@openssh.com` is disabled until Synology eventually provides a patched version of OpenSSH with DSM. Last checked against: DSM 7.2.1-69057 Update 4.
 
 ### KEX
 

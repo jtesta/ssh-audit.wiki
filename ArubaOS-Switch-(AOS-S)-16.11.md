@@ -34,6 +34,11 @@ no ip ssh kex ecdh-sha2-nistp384
 no ip ssh kex ecdh-sha2-nistp521
 no ip ssh kex diffie-hellman-group14-sha1
 
+# Starting with 16.11.0015:
+no ip ssh host-key-algorithm x509v3-ssh-rsa
+no ip ssh host-key-algorithm ssh-dss
+no ip ssh host-key-algorithm ssh-rsa
+
 exit
 ```
 

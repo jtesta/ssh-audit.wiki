@@ -1,4 +1,4 @@
-RouterOS is an embedded operating system used on various appliances from Mikrotik. Depending on the version of RouterOS, not all commands may be available, and if major differences are known, they are combined in a version-specific section.
+RouterOS (sometimes shortened to ROS) is an embedded operating system used on various appliances from Mikrotik. Depending on the version of RouterOS, not all commands may be available, and if major differences are known, they are combined in a version-specific section.
 
 SSH into an appliance or virtual machine running RouterOS, or in case of a physical device use a local serial connection in order to apply these options.
 
@@ -18,7 +18,7 @@ What's new in 7.7 (2023-Jan-12 09:35):
 
 [...]
 
-*) ssh - added support for Ed25519 key exchange;``
+*) ssh - added support for Ed25519 key exchange;
 ```
 
 ## RouterOS <= 7.6
@@ -35,6 +35,10 @@ In most versions of RouterOS the options available don't permit reaching a perfe
 * Host-key algorithms: Not (yet) adjustable.
 * Key exchange algorithms: Offers only limited adjustability (``strong-crypto=yes``)
 * Message authentication codes: Not (yet) adjustable.
+
+## Additional information
+
+* [Mikrotik RouterOS documentation: Pages > RouterOS > Management tools > SSH](https://help.mikrotik.com/docs/display/ROS/SSH)
 
 ## Validated versions
 

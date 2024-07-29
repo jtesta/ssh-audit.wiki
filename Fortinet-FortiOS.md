@@ -132,7 +132,7 @@ end
 In most versions of FortiOS the configuration options available don't permit reaching a perfect score, here are some of the reasons:
 
 * Ciphers: Only after FortiOS 7.0.2 certain ciphers can be individually enabled and disabled.
-* Host-key algorithms: Only pretty recent FortiOS version 7.4.1 or later permit configuring host keys algorithms, therefore ``rsa-sha2-256`` and ``rsa-sha2-512`` cannot be disabled in older releases.
+* Host-key algorithms: Only after FortiOS 7.4.1 allows configuring host keys algorithms, therefore ``rsa-sha2-256`` and ``rsa-sha2-512`` cannot be disabled in older releases.
 
 ## Validated versions
 

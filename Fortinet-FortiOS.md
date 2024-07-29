@@ -36,7 +36,7 @@ end
 
 ## FortiOS >= 7.4.0 <= 7.6.0
 
-FortiOS 7.4 releases have introduced changes with individual releases, they are summarized into a single section:
+FortiOS 7.4 releases have introduced changes with individual releases, they are summarized into a single section referencing the latest (known/checked) minor release:
 
 * 7.4.2: ``set ssh-hostkey-algo`` changed, more configurable SSH host key algorithms became available
 * 7.4.1: ``set ssh-kex-algo`` changed, more configurable KEX algorithms became available.

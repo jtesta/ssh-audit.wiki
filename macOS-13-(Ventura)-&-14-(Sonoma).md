@@ -19,6 +19,7 @@ mv /etc/ssh/moduli.safe /etc/ssh/moduli
 ```
 4. Restrict supported key exchange, cipher, and MAC algorithms
 ```bash
+[ -d /etc/ssh/sshd_config.d ] || /bin/mkdir etc/ssh/sshd_config.d
 echo '
 # Restrict key exchange, cipher, and MAC algorithms, as per sshaudit.com
 # hardening guide.

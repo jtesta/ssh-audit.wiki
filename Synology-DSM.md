@@ -27,7 +27,7 @@ aes256-gcm@openssh.com
 chacha20-poly1305@openssh.com
 ```
 
-DSM versions earlier than 7.2.2: In order to work around [CVE-2023-48795](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-48795) leave `chacha20-poly1305@openssh.com` disabled.
+DSM versions earlier than 7.2.2: In order to work around [CVE-2023-48795](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-48795), disable `chacha20-poly1305@openssh.com`.
 
 ### KEX
 

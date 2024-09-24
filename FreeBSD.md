@@ -1,4 +1,4 @@
-> **Note**
+> [!NOTE]
 >
 > Taken from: https://github.com/bsdlabs/ssh-hardening
 

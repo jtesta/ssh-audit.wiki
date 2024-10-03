@@ -4,9 +4,9 @@ SSH into an appliance running FortiOS, or use a local serial connection in order
 
 ## FortiOS >= 7.4.0
 
-FortiOS 7.4 releases have introduced sometimes major changes with each individual release, they are summarized into a single section referencing only the latest version but are outlined here:
+Individual FortiOS 7.4.x versions have sometimes introduced changes or added features, they are summarized into a single section referencing only the latest version but are outlined here and recommendations apply to the latest (known) version:
 
-* 7.4.4: Most commands related to SSH have been moved from ``config system global`` to ``config system ssh-config``, one command was also renamed
+* 7.4.4: Most commands related to SSH have moved from ``config system global`` to ``config system ssh-config``, one command was also renamed
 * 7.4.2: ``set ssh-hostkey-algo`` changed, more configurable SSH host key algorithms became available
 * 7.4.1: ``set ssh-kex-algo`` changed, more configurable KEX algorithms became available
 * 7.4.0: ``set ssh-hostkey-algo`` added, it allows configuring one or more SSH host key algorithms

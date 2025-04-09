@@ -6,6 +6,7 @@ Unofficial, community-provided guides are below:
 
 * [ArubaOS Switch (AOS S) 16.11](https://github.com/jtesta/ssh-audit/wiki/ArubaOS-Switch-(AOS-S)-16.11)
 * [Dropbear 2022.83](https://github.com/jtesta/ssh-audit/wiki/Dropbear-2022.83)
+* [Extreme Networks switches](https://github.com/jtesta/ssh-audit/wiki/Extreme-Networks-(Fabric-Engine-and-Switch-Engine))
 * [[Fortinet FortiOS|Fortinet-FortiOS]]
 * [[FreeBSD|FreeBSD]]
 * [[macOS 13 (Ventura) & 14 (Sonoma)|macOS-13-(Ventura)-&-14-(Sonoma)]]

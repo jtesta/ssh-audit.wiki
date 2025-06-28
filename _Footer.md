@@ -1,1 +1,1 @@
-Taken from: https://github.com/bsdlabs/ssh-hardening
+_footer

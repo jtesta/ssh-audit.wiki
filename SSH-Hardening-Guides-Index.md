@@ -12,6 +12,7 @@ Unofficial, community-provided guides are below:
 * [[macOS 13 (Ventura) & 14 (Sonoma)|macOS-13-(Ventura)-&-14-(Sonoma)]]
 * [[OPNsense|OPNsense-20.7-and-newer]]
 * [Proxmox-VE-7.3-6](https://github.com/jtesta/ssh-audit/wiki/Proxmox-VE-7.3-6)
+* [Redhat & Fedora](https://github.com/jtesta/ssh-audit/wiki/Redhat-&-Fedora)
 * [[Synology Disk Station Manager (DSM)|Synology-DSM]]
 * [[Void Linux|Void Linux]]
 

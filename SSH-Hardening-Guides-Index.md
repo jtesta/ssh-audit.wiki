@@ -4,6 +4,7 @@ Official hardening guides are available here: https://www.sshaudit.com/hardening
 
 Unofficial, community-provided guides are below:
 
+* [[Arch|Arch]]
 * [ArubaOS Switch (AOS S) 16.11](https://github.com/jtesta/ssh-audit/wiki/ArubaOS-Switch-(AOS-S)-16.11)
 * [Dropbear 2022.83](https://github.com/jtesta/ssh-audit/wiki/Dropbear-2022.83)
 * [Extreme Networks switches](https://github.com/jtesta/ssh-audit/wiki/Extreme-Networks-(Fabric-Engine-and-Switch-Engine))
@@ -12,7 +13,7 @@ Unofficial, community-provided guides are below:
 * [[macOS 13 (Ventura) & 14 (Sonoma)|macOS-13-(Ventura)-&-14-(Sonoma)]]
 * [[OPNsense|OPNsense-20.7-and-newer]]
 * [Proxmox-VE-7.3-6](https://github.com/jtesta/ssh-audit/wiki/Proxmox-VE-7.3-6)
-* [Redhat & Fedora](https://github.com/jtesta/ssh-audit/wiki/Redhat-&-Fedora)
+* [[Redhat & Fedora|Redhat & Fedora]]
 * [[Synology Disk Station Manager (DSM)|Synology-DSM]]
 * [[Void Linux|Void Linux]]
 

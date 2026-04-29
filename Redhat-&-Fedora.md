@@ -1,6 +1,7 @@
 Tested against:
 * Red Hat Enterprise Linux (RHEL) 10.1
 * Fedora 43
+* Fedora 44
 
 # Server
 ```
